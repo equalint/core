@@ -1,5 +1,5 @@
 {
-  "name": "core",
+  "name": "@equalint/core",
   "version": "0.0.1",
   "description": "Core engine for the EquaLint accessibility evidence toolkit",
   "main": "index.js",
